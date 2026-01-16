@@ -1,13 +1,14 @@
 # Wallpaper Changer with P5R Calendar Overlay
 
-This script automatically changes your wallpaper based on time of day (sunrise/sunset) and overlays a Persona 5 Royal-style calendar with current weather information. The calendar updates every hour (configurable).
+This script automatically changes your wallpaper based on time of day (sunrise/sunset) and overlays a Persona 5 Royal-style calendar with current weather information. The calendar updates every hour (configurable). See the image below for an example.
+
+![](example_screen.png)
 
 ## Features
 
 - **Automatic day/night wallpaper switching** based on sunrise/sunset times
 - **Hourly calendar updates** with current date and weather
 - **Weather integration** via OpenWeatherMap API (optional)
-- **Original wallpapers preserved** - modified versions saved to temp directory
 - **Customizable calendar position** on your wallpaper
 
 ## Requirements
